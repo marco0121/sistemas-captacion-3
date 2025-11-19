@@ -1,0 +1,14 @@
+# Ignore Gradle project-specific cache directory
+.gradle/
+
+# Ignore Gradle build output directory
+build/
+
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+.scannerwork/
+.settings/
+.classpath
+log/
